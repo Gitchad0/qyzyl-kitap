@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-sand text-ink font-sans}h1,h2,h3{@apply font-serif}
+.btn{@apply inline-block rounded-full px-6 py-3 font-semibold transition hover:-translate-y-0.5 active:scale-95}
+.wrap{@apply max-w-6xl mx-auto px-5 py-12}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
